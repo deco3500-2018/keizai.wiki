@@ -46,7 +46,7 @@ iv. “Gengo” has a chatbot character to motivate learners by reminding them o
 
 ## Process
 
-### 1. Overal Process
+### 1. Overall Process
 
 __Background Research__          →  Determined to focus on conversation aspect 
 
@@ -107,27 +107,30 @@ User research & Expert interview: [LINK](https://github.com/deco3500-2018/keizai
 
 - Basic Feature:
 
-Prototype: [LINK](https://github.com/deco3500-2018/keizai/tree/master/prototypes/low%20fidelity).
+    Prototype: [LINK](https://github.com/deco3500-2018/keizai/tree/master/prototypes/low%20fidelity).
 
-i. Log in
 
-ii. Profile
 
-iii. Pair matching (automatic, based on users’ interest)
+    i. Log in
 
-iv. Texting as a main communication tool with options for video calls and voice messages
+    ii. Profile
+
+    iii. Pair matching (automatic, based on users’ interest)
+
+    iv. Texting as a main communication tool with options for video calls and voice messages
 
 - Design rationale:
 
-Design description & reqirements: [LINK](https://github.com/deco3500-2018/keizai/tree/master/Low%20fidelity%20prototype/01_Design/02_Design%20description%20_%20justification).
+    Design description & reqirements: [LINK](https://github.com/deco3500-2018/keizai/tree/master/Low%20fidelity%20prototype/01_Design/02_Design%20description%20_%20justification).
 
-i. Mainly focusing on communicative learning because it is proven to be more effective than the traditional learning style (focusing on vocabularies and grammars) 
 
-ii. Introducing one-on-one conversation style with native speakers because it is reported to be motivating and suitable for adults’ learning
+    i. Mainly focusing on communicative learning because it is proven to be more effective than the traditional learning style (focusing on vocabularies and grammars) 
+
+    ii. Introducing one-on-one conversation style with native speakers because it is reported to be motivating and suitable for adults’ learning
  
-iii. Having multiple communication methods to enable users to practice all of the 4 skills (reading, listening, speaking, and writing)
+    iii. Having multiple communication methods to enable users to practice all of the 4 skills (reading, listening, speaking, and writing)
 
-iv. Having texting as the main function because it is the most common way of online communication today and it allows learners to have some time to think what to say, which is reported to be essential for them.
+    iv. Having texting as the main function because it is the most common way of online communication today and it allows learners to have some time to think what to say, which is reported to be essential for them.
 
 
 - The main focus for testing: 
@@ -200,11 +203,13 @@ iv. Having texting as the main function because it is the most common way of onl
 
 - Considerations for the future prototype:
 
-    i.
+    i. Need to conduct more user testing for smart-bot to adjust its function to users’ needs
     
-    ii.
+    ii. Need to assess users’ retention which is one of the important success  criteria
     
-    iii.
+    iii. Need to consider how to manage the pair matching if there is a gap between the number of native speakers and language learners
+
+    iv. Need to find a suitable medium to find volunteers for native speakers (One possibility is Facebook as an existing similar service utilizes it which they reported to be working well.)
 
 ### 6. Team Work
 
