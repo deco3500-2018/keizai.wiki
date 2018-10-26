@@ -167,13 +167,13 @@ User research & Expert interview: [LINK](https://github.com/deco3500-2018/keizai
     Prototype: [LINK](https://marvelapp.com/478762d)
 
 - Design rationale:
-    Design description & requirements: [LINK]()
+    Design description & requirements: [LINK](https://github.com/deco3500-2018/keizai/tree/master/Final%20prototype/01_Design/02_Design%20description%20_%20justification)
 
 - The main focus for testing: 
 
-    Demo approach: [LINK]()
+    Demo approach: [LINK](https://github.com/deco3500-2018/keizai/blob/master/Final%20prototype/02_Demo%20(in%20the%20showcase)/01_Demo%20approach.docx)
     
-    Demo results: [LINK]()
+    Demo results: [LINK](https://github.com/deco3500-2018/keizai/blob/master/Final%20prototype/02_Demo%20(in%20the%20showcase)/02_Demo%20results_final%20prototype.xlsx)
 
   i. To check users’ perception for the communication methods which is functioning for users’ input/output
   
