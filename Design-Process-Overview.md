@@ -135,9 +135,9 @@ User research & Expert interview: [LINK](https://github.com/deco3500-2018/keizai
 
 ### 4. Second prototype (high fidelity)
 
-Testing approach: [LINK]()
+Testing approach: [LINK](https://github.com/deco3500-2018/keizai/blob/master/High%20fidelity%20prototype/02_Testing/01_Testing%20Approach_high%20fidelity.docx)
 
-Testing results: [LINK]()
+Testing results: [LINK](https://github.com/deco3500-2018/keizai/blob/master/High%20fidelity%20prototype/02_Testing/02_Testing%20results_high%20fidelity.xlsx)
 
 
 
@@ -145,7 +145,7 @@ Testing results: [LINK]()
     Prototype: [LINK](https://marvelapp.com/a2j3jg0)
 
 - Design rationale:
-    Design description & requirements: [LINK]()
+    Design description & requirements: [LINK](https://github.com/deco3500-2018/keizai/tree/master/High%20fidelity%20prototype/01_Design/02_Design%20description%20_%20justification)
 
 
 - The main focus for testing: 
