@@ -123,15 +123,14 @@ User research & Expert interview: [LINK](https://github.com/deco3500-2018/keizai
 
 - Basic function determined through the first prototype:
 
-  i. 
-  ii.
-  iii.
+  i. To motivate language learners to keep learning
+  ii. To have conversation topics available for those who need them
+  iii. To provide a pair matching method that makes language learners feel comfortable to expose
 
 - Changes for the next prototype:
 
-  i.
-  ii.
-  iii.
+  i. Implement a smart bot to motivate learners by reminding them of their learning purposes every day, and support the conversation when necessary.
+  ii. Let language learners choose their partner based on their preferences by utilizing filter functions for common factors.
 
 ### 4. Second prototype (high fidelity)
 
@@ -154,11 +153,11 @@ User research & Expert interview: [LINK](https://github.com/deco3500-2018/keizai
 
 - Changes for the next prototype:
 
-  i.
+  i. To add “back” buttons to enable users to navigate to and from screens, also to update decisions made in previous steps
   
-  ii.
-  
-  iii.
+  ii. Add a smart-bot as a floating element in the voice and text message sections so that the users can access directly to it
+
+ 
   
   
 ### 5. Final prototype (high-fidelity with core function working for demonstration)
