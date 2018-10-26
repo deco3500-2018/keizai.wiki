@@ -213,3 +213,4 @@ User research & Expert interview: [LINK](https://github.com/deco3500-2018/keizai
 
 ### 6. Team Work
 
+Team Work Allocation: [LINK](https://github.com/deco3500-2018/keizai/blob/master/TeamWorkAllocation.docx)
