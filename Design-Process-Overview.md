@@ -85,9 +85,9 @@ __Final Prototype (high-fidelity-2)__ → Future design direction
 
 
 ### 2. Background & User Research
-Academic studies: [LINK]().
+Academic studies: [LINK](https://github.com/deco3500-2018/keizai/blob/master/AcademicStudies.md).
 
-Existing solutions: [LINK]().
+Existing solutions: [LINK](https://github.com/deco3500-2018/keizai/blob/master/ExistingSolutions.md).
 
 User research & Expert interview: [LINK]().
 
