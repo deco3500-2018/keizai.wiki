@@ -60,7 +60,7 @@ User research & Expert interview: [LINK]().
 
 - Basic Feature:
 
-  Prototype: [LINK]().
+  Prototype: [LINK](https://github.com/deco3500-2018/keizai/tree/master/prototypes/low%20fidelity).
 
 - Design rationale:
 
@@ -95,7 +95,7 @@ Testing results: [LINK]()
 
 
 - Basic Feature: 
-    Prototype: [LINK]()
+    Prototype: [LINK](https://marvelapp.com/a2j3jg0)
 
 - Design rationale:
     Design description & requirements: [LINK]()
@@ -122,7 +122,7 @@ Testing results: [LINK]()
 ### 5. Final prototype (high-fidelity with core function working for demonstration)
 
 - Basic Feature: 
-    Prototype: [LINK]()
+    Prototype: [LINK](https://marvelapp.com/478762d)
 
 - Design rationale:
     Design description & requirements: [LINK]()
