@@ -89,7 +89,7 @@ Academic studies: [LINK](https://github.com/deco3500-2018/keizai/blob/master/Aca
 
 Existing solutions: [LINK](https://github.com/deco3500-2018/keizai/blob/master/ExistingSolutions.md).
 
-User research & Expert interview: [LINK]().
+User research & Expert interview: [LINK](https://github.com/deco3500-2018/keizai/tree/master/User%20Research%20%26%20Expert%20Interview).
 
 
 - Main findings to support our design decision: See “Background” section in the poster
