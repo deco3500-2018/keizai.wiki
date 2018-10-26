@@ -110,8 +110,11 @@ User research & Expert interview: [LINK](https://github.com/deco3500-2018/keizai
 Prototype: [LINK](https://github.com/deco3500-2018/keizai/tree/master/prototypes/low%20fidelity).
 
 i. Log in
+
 ii. Profile
+
 iii. Pair matching (automatic, based on users’ interest)
+
 iv. Texting as a main communication tool with options for video calls and voice messages
 
 - Design rationale:
@@ -119,12 +122,16 @@ iv. Texting as a main communication tool with options for video calls and voice 
 Design description & reqirements: [LINK](https://github.com/deco3500-2018/keizai/tree/master/Low%20fidelity%20prototype/01_Design/02_Design%20description%20_%20justification).
 
 i. Mainly focusing on communicative learning because it is proven to be more effective than the traditional learning style (focusing on vocabularies and grammars) 
-ii. Introducing one-on-one conversation style with native speakers because it is reported to be motivating and suitable for adults’ learning 
+
+ii. Introducing one-on-one conversation style with native speakers because it is reported to be motivating and suitable for adults’ learning
+ 
 iii. Having multiple communication methods to enable users to practice all of the 4 skills (reading, listening, speaking, and writing)
+
 iv. Having texting as the main function because it is the most common way of online communication today and it allows learners to have some time to think what to say, which is reported to be essential for them.
 
 
 - The main focus for testing: 
+
   Testing approach: [LINK](https://github.com/deco3500-2018/keizai/blob/master/Low%20fidelity%20prototype/02_Testing/01_Testing%20approach.docx).
 
   Testing results: [LINK](https://github.com/deco3500-2018/keizai/blob/master/Low%20fidelity%20prototype/02_Testing/02_Testing%20results.xlsx).
