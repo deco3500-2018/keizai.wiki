@@ -135,11 +135,6 @@ User research & Expert interview: [LINK](https://github.com/deco3500-2018/keizai
 
 ### 4. Second prototype (high fidelity)
 
-Testing approach: [LINK](https://github.com/deco3500-2018/keizai/blob/master/High%20fidelity%20prototype/02_Testing/01_Testing%20Approach_high%20fidelity.docx)
-
-Testing results: [LINK](https://github.com/deco3500-2018/keizai/blob/master/High%20fidelity%20prototype/02_Testing/02_Testing%20results_high%20fidelity.xlsx)
-
-
 
 - Basic Feature: 
     Prototype: [LINK](https://marvelapp.com/a2j3jg0)
@@ -150,9 +145,9 @@ Testing results: [LINK](https://github.com/deco3500-2018/keizai/blob/master/High
 
 - The main focus for testing: 
 
-    Testing approach: [LINK]()
-    
-    Testing results: [LINK]()
+    Testing approach: [LINK](https://github.com/deco3500-2018/keizai/blob/master/High%20fidelity%20prototype/02_Testing/01_Testing%20Approach_high%20fidelity.docx)
+
+    Testing results: [LINK](https://github.com/deco3500-2018/keizai/blob/master/High%20fidelity%20prototype/02_Testing/02_Testing%20results_high%20fidelity.xlsx)
 
     i. To check users’ perception for the pair matching and the smart-bot, which have been changed/added from the previous prototype
     ii. To check the usability 
