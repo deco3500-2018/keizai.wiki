@@ -111,13 +111,13 @@ User research & Expert interview: [LINK](https://github.com/deco3500-2018/keizai
 
 - Design rationale:
 
-  Design description & reqirements: [LINK]().
+  Design description & reqirements: [LINK](https://github.com/deco3500-2018/keizai/tree/master/Low%20fidelity%20prototype/01_Design/02_Design%20description%20_%20justification).
 
 - The main focus for testing: 
 
-  Testing approach: [LINK]().
+  Testing approach: [LINK](https://github.com/deco3500-2018/keizai/blob/master/Low%20fidelity%20prototype/02_Testing/01_Testing%20approach.docx).
 
-  Testing results: [LINK]().
+  Testing results: [LINK](https://github.com/deco3500-2018/keizai/blob/master/Low%20fidelity%20prototype/02_Testing/02_Testing%20results.xlsx).
 
   i. To Understand users’ perception for pair matching and communication method
 
