@@ -75,7 +75,7 @@ __First Prototype (low-fidelity)__      → Determined basic functions
 
 
 
-__Second Prototype (high-fidelity-1__     → Improved Usability
+__Second Prototype (high-fidelity-1)__     → Improved Usability
 
 ▼   - User testing for usability
 
@@ -83,6 +83,9 @@ __Second Prototype (high-fidelity-1__     → Improved Usability
 
 __Final Prototype (high-fidelity-2)__ → Future design direction
 
+__Week 9 Standup__     → [LINK](https://github.com/deco3500-2018/keizai/blob/master/Week9Standup.docx)
+
+__Week 11 Standup__     → [LINK](https://github.com/deco3500-2018/keizai/blob/master/Week11Standup.docx)
 
 ### 2. Background & User Research
 Academic studies: [LINK](https://github.com/deco3500-2018/keizai/blob/master/AcademicStudies.md).
